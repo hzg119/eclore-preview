@@ -707,6 +707,9 @@ html.is-replay body { overflow: hidden; }
   font-size: var(--fs-s);
 }
 .replay__sec { margin-top: 36px; }
+.replay__sec + .replay__sec,
+.clip + .clip { border-top: 1px solid rgba(74, 45, 49, .09); }
+.replay__sec + .replay__sec { margin-top: 32px; padding-top: 28px; }
 .replay__sub {
   margin-bottom: 14px;
   color: var(--ink-deep);
@@ -766,7 +769,8 @@ html.is-replay body { overflow: hidden; }
 }
 .shots__btn:disabled { color: var(--line); cursor: default; }
 .shots__btn:focus-visible { outline: 2px solid var(--rose); outline-offset: -4px; border-radius: 999px; }
-.clips { display: grid; gap: 28px; }
+.clips { display: grid; }
+.clip + .clip { margin-top: 24px; padding-top: 24px; }
 .clip__frame {
   position: relative;
   aspect-ratio: 16 / 9;
